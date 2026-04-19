@@ -1,0 +1,5 @@
+package service-rpc:service;
+
+world service {
+  export wasi:cli/run@0.2.6;
+}

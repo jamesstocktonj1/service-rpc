@@ -1,2 +1,4 @@
 build/
-**/gen
+**/gen/wit_exports
+**/gen/wasi
+**/wit/deps
